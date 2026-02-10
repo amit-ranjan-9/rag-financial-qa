@@ -1,0 +1,119 @@
+[
+  {
+    "question_id": 1,
+    "answer": "According to the Apple 10-K, Page 32, Apple's total net sales for the fiscal year ended September 28, 2024, is $391,035 million.",
+    "sources": [
+      "Apple 10-K, p. 38",
+      "Apple 10-K, p. 24",
+      "Apple 10-K, p. 32"
+    ]
+  },
+  {
+    "question_id": 2,
+    "answer": "15,115,823,000 shares of common stock were issued and outstanding as of October 18, 2024.",
+    "sources": [
+      "Apple 10-K, p. 2",
+      "Apple 10-K, p. 22",
+      "Tesla 10-K, p. 2"
+    ]
+  },
+  {
+    "question_id": 3,
+    "answer": "This question cannot be answered based on the provided documents.",
+    "sources": [
+      "Apple 10-K, p. 38",
+      "Apple 10-K, p. 24",
+      "Apple 10-K, p. 45"
+    ]
+  },
+  {
+    "question_id": 4,
+    "answer": "The Apple 10-K report for 2024 was signed on November 1, 2024. However, the exact date it was filed with the SEC is not explicitly mentioned in the provided context.",
+    "sources": [
+      "Apple 10-K, p. 118",
+      "Apple 10-K, p. 52",
+      "Apple 10-K, p. 8"
+    ]
+  },
+  {
+    "question_id": 5,
+    "answer": "This question cannot be answered based on the provided documents.",
+    "sources": [
+      "Apple 10-K, p. 8",
+      "Apple 10-K, p. 115",
+      "Apple 10-K, p. 58"
+    ]
+  },
+  {
+    "question_id": 6,
+    "answer": "Based on the provided context, Tesla's total revenue for the year ended December 31, 2023, is $96,773 million. This information can be found on Page 51 of the Tesla 10-K document under the \"Consolidated Statements of Operations\" section.",
+    "sources": [
+      "Tesla 10-K, p. 51",
+      "Tesla 10-K, p. 54",
+      "Tesla 10-K, p. 124"
+    ]
+  },
+  {
+    "question_id": 7,
+    "answer": "To find the percentage of total revenue from Automotive Sales (excluding Leasing) in 2023, we need to subtract the Automotive Leasing revenue from the total Automotive Sales revenue and then divide by the total revenue.\n\nTotal Automotive Sales revenue in 2023 = $78,509\nAutomotive Leasing revenue in 2023 = $2,120\nTotal Automotive Sales (excluding Leasing) revenue in 2023 = $78,509 - $2,120 = $76,389\n\nTotal revenue in 2023 = $96,773\n\nPercentage of total revenue from Automotive Sales (excluding Leasing) in 2023 = ($76,389 / $96,773) * 100\n= 79%\n\nSo, approximately 79% of Tesla's total revenue in 2023 came from Automotive Sales (excluding Leasing).",
+    "sources": [
+      "Tesla 10-K, p. 51",
+      "Tesla 10-K, p. 59",
+      "Tesla 10-K, p. 40"
+    ]
+  },
+  {
+    "question_id": 8,
+    "answer": "According to the context, Tesla states that they are highly dependent on Elon Musk because he does not devote his full time and attention to Tesla, despite being highly active in the company's management.",
+    "sources": [
+      "Tesla 10-K, p. 22",
+      "Tesla 10-K, p. 89",
+      "Tesla 10-K, p. 124"
+    ]
+  },
+  {
+    "question_id": 9,
+    "answer": "Based on the provided context, Tesla currently produces and delivers the following types of vehicles:\n\n1. Model S\n2. Model X\n3. Model 3\n4. Model Y\n5. Cybertruck\n6. Tesla Semi (in pilot production)\n7. Tesla Roadster (in development)\n\nNote that the Tesla Semi and Tesla Roadster are mentioned as being in pilot production and development, respectively, but it is not explicitly stated that they are currently being delivered to customers.",
+    "sources": [
+      "Tesla 10-K, p. 35",
+      "Tesla 10-K, p. 51",
+      "Tesla 10-K, p. 8"
+    ]
+  },
+  {
+    "question_id": 10,
+    "answer": "The purpose of Tesla's 'lease pass-through fund arrangements' is to finance the cost of solar energy systems with investors through arrangements contractually structured as master leases for an initial term ranging between 10 and 25 years.",
+    "sources": [
+      "Tesla 10-K, p. 82",
+      "Tesla 10-K, p. 51",
+      "Tesla 10-K, p. 59"
+    ]
+  },
+  {
+    "question_id": 11,
+    "answer": "This question cannot be answered based on the provided documents. The documents provided include Tesla's 10-K reports for 2023 and Apple's 10-K report for 2024, but there is no information about Tesla's stock price forecast for 2025.",
+    "sources": [
+      "Tesla 10-K, p. 111",
+      "Tesla 10-K, p. 124",
+      "Tesla 10-K, p. 51"
+    ]
+  },
+  {
+    "question_id": 12,
+    "answer": "This question cannot be answered based on the provided documents.\n\nThe provided documents are Apple's 10-K form for the year 2024, and they do not contain any information about the CFO as of 2025. The CFO mentioned in the documents is Luca Maestri, but the documents do not provide any information about his status as of 2025.",
+    "sources": [
+      "Apple 10-K, p. 52",
+      "Apple 10-K, p. 10",
+      "Apple 10-K, p. 7"
+    ]
+  },
+  {
+    "question_id": 13,
+    "answer": "This question cannot be answered based on the provided documents.",
+    "sources": [
+      "Tesla 10-K, p. 15",
+      "Tesla 10-K, p. 111",
+      "Tesla 10-K, p. 114"
+    ]
+  }
+]
